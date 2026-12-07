@@ -337,8 +337,8 @@ class NativeCoreActivity : SDLActivity(), InputManager.InputDeviceListener {
 
   /**
    * The emulation stops while the activity is paused (the device suspends,
-   * another app in front) or the menu is open (or MainUI's), and goes on where
-   * it stopped when neither is (nativeSetPaused).
+   * another app in front) or the menu is open, and goes on where it stopped
+   * when neither is (nativeSetPaused).
    */
   private var activityPaused = false
   private var menuDialogs = 0
